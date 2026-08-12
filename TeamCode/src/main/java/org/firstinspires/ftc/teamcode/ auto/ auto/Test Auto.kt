@@ -25,7 +25,7 @@ class TestAuto : NextFTCOpMode() {
         )
     }
 
-    val open = Pose(56.0, 8.0, Math.toRadians(90.0))
+    val pathOne = Pose(56.0, 8.0, Math.toRadians(90.0))
     val pointblank2 = Pose(18.8, 35.0, Math.toRadians(90.0))
     val pointblank3 = Pose(51.0, 6.0, Math.toRadians(90.0))
     val pointblank4 = Pose(12.4, 47.0, Math.toRadians(90.0))
@@ -64,10 +64,6 @@ class TestAuto : NextFTCOpMode() {
             .build()
 
         pathFive = PedroComponent.follower.pathBuilder()
-            .addPath(BezierLine(pointblank5, end))
-            .setLinearHeadingInterpolation(pointblank5.heading, end.heading)
-            .build()
-        end = PedroComponent.follower.pathBuilder()
             .addPath(BezierLine(pointblank5, end))
             .setLinearHeadingInterpolation(pointblank5.heading, end.heading)
             .build()
